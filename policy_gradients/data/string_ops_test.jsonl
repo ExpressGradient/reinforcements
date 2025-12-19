@@ -1,0 +1,30 @@
+{"messages":[{"role":"user","content":"Join the pieces 'sun', '_', and 'rise' into one string. Reply with only the final string."},{"role":"assistant","content":"sun_rise"}]}
+{"messages":[{"role":"user","content":"In the word 'planet', what is the first character? Reply with only that character."},{"role":"assistant","content":"p"}]}
+{"messages":[{"role":"user","content":"In the word 'planet', what is the last character? Reply with only that character."},{"role":"assistant","content":"t"}]}
+{"messages":[{"role":"user","content":"Take characters 4 through 7 (1-based) from the string 'classroom'. Reply with only the resulting substring."},{"role":"assistant","content":"ssro"}]}
+{"messages":[{"role":"user","content":"From 'abcdefghij', take every other character starting with the first character. Reply with only the result."},{"role":"assistant","content":"acegi"}]}
+{"messages":[{"role":"user","content":"From 'abcdefghij', take every other character starting with the second character. Reply with only the result."},{"role":"assistant","content":"bdfhj"}]}
+{"messages":[{"role":"user","content":"Reverse the string 'drawer'. Reply with only the reversed string."},{"role":"assistant","content":"reward"}]}
+{"messages":[{"role":"user","content":"Convert the string 'c0dE' to uppercase. Reply with only the final string."},{"role":"assistant","content":"C0DE"}]}
+{"messages":[{"role":"user","content":"Convert the string 'ShOuT' to lowercase. Reply with only the final string."},{"role":"assistant","content":"shout"}]}
+{"messages":[{"role":"user","content":"Replace all 'e' characters with 'a' in the string 'cheese'. Reply with only the final string."},{"role":"assistant","content":"chaasa"}]}
+{"messages":[{"role":"user","content":"Remove the prefix 'anti' from the string 'antidote'. Reply with only the final string."},{"role":"assistant","content":"dote"}]}
+{"messages":[{"role":"user","content":"Add the prefix 're' to the string 'write'. Reply with only the final string."},{"role":"assistant","content":"rewrite"}]}
+{"messages":[{"role":"user","content":"Remove the suffix '.log' from the string 'server.log'. Reply with only the final string."},{"role":"assistant","content":"server"}]}
+{"messages":[{"role":"user","content":"Repeat the string 'go' four times with no spaces. Reply with only the final string."},{"role":"assistant","content":"gogogogo"}]}
+{"messages":[{"role":"user","content":"Insert '-' between each character of 'XYZ'. Reply with only the final string."},{"role":"assistant","content":"X-Y-Z"}]}
+{"messages":[{"role":"user","content":"Trim leading and trailing spaces from '  spaced out   '. Reply with only the final string."},{"role":"assistant","content":"spaced out"}]}
+{"messages":[{"role":"user","content":"Take the substring from index 2 up to index 6 (0-based, end exclusive) of 'notebook'. Reply with only the result."},{"role":"assistant","content":"tebo"}]}
+{"messages":[{"role":"user","content":"Take the last 3 characters of 'backpack'. Reply with only the result."},{"role":"assistant","content":"ack"}]}
+{"messages":[{"role":"user","content":"How many characters are in the string 'puzzle'? Reply with only the number."},{"role":"assistant","content":"6"}]}
+{"messages":[{"role":"user","content":"In 'mississippi', what is the 0-based index of the first 's'? Reply with only the number."},{"role":"assistant","content":"2"}]}
+{"messages":[{"role":"user","content":"Replace the first occurrence of 'aa' with 'b' in 'aaaa'. Reply with only the final string."},{"role":"assistant","content":"baaa"}]}
+{"messages":[{"role":"user","content":"Take 2 characters starting at position 6 (1-based) in 'sunflower'. Reply with only the result."},{"role":"assistant","content":"ow"}]}
+{"messages":[{"role":"user","content":"Remove all spaces from the string 'x y  z'. Reply with only the final string."},{"role":"assistant","content":"xyz"}]}
+{"messages":[{"role":"user","content":"Replace '/' with '-' in '2024/12/31'. Reply with only the final string."},{"role":"assistant","content":"2024-12-31"}]}
+{"messages":[{"role":"user","content":"Capitalize only the first letter of 'world'. Reply with only the final string."},{"role":"assistant","content":"World"}]}
+{"messages":[{"role":"user","content":"Swap the case of each letter in 'aBCd'. Reply with only the final string."},{"role":"assistant","content":"AbcD"}]}
+{"messages":[{"role":"user","content":"Take characters at positions 2, 4, and 6 (1-based) from 'uvwxyz'. Reply with only the result."},{"role":"assistant","content":"vwy"}]}
+{"messages":[{"role":"user","content":"Join 'left' and 'right' with a single space. Reply with only the final string."},{"role":"assistant","content":"left right"}]}
+{"messages":[{"role":"user","content":"Surround the string 'node' with '{' and '}'. Reply with only the final string."},{"role":"assistant","content":"{node}"}]}
+{"messages":[{"role":"user","content":"Remove all vowels (a, e, i, o, u) from 'automation'. Reply with only the final string."},{"role":"assistant","content":"tmtn"}]}
